@@ -8,7 +8,7 @@ My projects bring together software development, Python and applied AI, and soft
 - 🧪 QA through API testing, automation, and defect documentation.
 - 💻 Web development with JavaScript, TypeScript, React, and Next.js.
 
-## 🚀 Featured projects
+## 🚀 Featured Projects
 
 ### ⚽ ScoutAI
 A football analytics app for comparing players, exploring rankings with adjustable weights, and finding similar player profiles using Machine Learning. Includes KMeans clustering, PCA visualizations, and automated tests.
